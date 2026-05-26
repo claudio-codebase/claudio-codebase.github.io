@@ -1,22 +1,44 @@
-### hello! 👋
-my name is claudio (they/them). i am computer science student at pomona college and software engineer. i will graduate in may 2026. my interests and experiences span across different engineering and non-engineering disciplines. you can find out a little bit more about me below: 
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/fbd0479c-a392-4ba3-b0d7-d325fdb0424e" />
 
-### internship experiences
+# hello! i'm claudio 👋😄
+
+i am a software engineer and a recent computer science graduate from pomona college. i posess both technical experience and leadership skills ~ applying both to new engineering challenges is what i am most excited about right now.
+
+# a little about me...
+
+### internships
 * i was a **software engineer intern @ microsoft** in the summer of 2025.
 * i was an **explorer intern @ microsoft** in the summer of 2024.
-* i was a **new technologist** in the summer of 2023.
 
-### coursework
-  - my past coursework includes: **data structures**, **algorithms**, **computer networks**, **computer systems**, **computability theory**, **functional programming**, socially-engaged software, computing education, and retro computing.
-  - i am currently studying **compilers** and **computational design tools** this semester. 
+### awards
+* i was awarded the **2026 [paul b yale computer science prize](https://www.pomona.edu/students/academic-awards-and-distinctions#:~:text=The%20Paul%20B.%20Yale%20Computer%20Science%20Prize)** by the cs faculty at pomona college.
+* i was selected as a **2026 lucy parsons labs fellowship finalist**.
+* i was awarded the **2025 tapia conference scholarship**.
 
-### on-campus experiences
-* i have served as a **teaching assistant** for three different versions of the introductory programming course. it's one of my favorite gigs!
-* i have served as a **program coordinator** for black and brown in computer science (bbics), an initiative within our computer science department to build community.
-* in my first two years of college, i worked at our i.t. department as a **service desk consultant**. i was **promoted** as student **supervisor** of the service desk in my second year.
-* i have served in various capacities in our student goverment, faculty governance, faculty search committees, and college-wide task forces. this includes my tenure as our student government's **vice-president of academic affairs**.
+### undergraduate coursework
+* **fundamental cs courses:** data structures, algorithms, computer systems
+* **cs electives:** computer networks, human computer interaction, computational design tools
+* **cs electives at harvey mudd college:** computing education research, compiler design
+* **other related courses:** socially-engaged software, retro computing
+ 
+### leadership
+* **program coordinator** of the black and brown in computer science (bbics) cohort for three years.
+* **teaching assistant** for three different versions of the introduction to computer science course.
+* **i.t. service desk supervisor** for one year, and a prior year without the supervisor title.
+* **vice-president of academic affairs** of pomona's student government.
 
-### other interests
-  - i am engaged in social justice, campus social life, and mentorship organizations on campus.
-  - some of the art i enjoy to make includes ceramics, photography, and collage.
-  - some of the activities i like to do are recreationally(!) cycling and rock climbing.
+### service
+a lot of my time in undergrad was spent serving as a voting or advisory member in student, faculty, and college committees.
+* **voting member:** the student senate, computer science faculty search committee, academic procedures committee, curriculum committee, food committee, senior class committee
+* **advisory member:** faculty position advisory committee, admissions and financial aid committee,  pomona college board of trustees educational quality comittee, advisory committee on building access, the shared governance taskforce
+* **chair:** academic affairs committee
+
+### speaking
+* i **moderated a panel** about the defunding of science research, featuring two faculty members and the director of sponsored research in the fall of 2025.
+* i **co-led** a public presentation about automatic license plate readers and their harms in our local communities in the spring of 2026.
+
+### other hobbies
+* art: photography, collage, ceramics, painting
+* sports: rock climbing, cycling
+
+
