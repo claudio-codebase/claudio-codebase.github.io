@@ -1,10 +1,10 @@
-<img height="450" alt="image" src="https://github.com/user-attachments/assets/fbd0479c-a392-4ba3-b0d7-d325fdb0424e" />
+### hello! i'm claudio 👋😄
 
-# hello! i'm claudio 👋😄
+i am a software engineer and a recent computer science graduate from pomona college. 
 
-i am a software engineer and a recent computer science graduate from pomona college. i posess both technical experience and leadership skills ~ applying both to new engineering challenges is what i am most excited about right now.
+---
 
-# a little about me...
+## a little about me...
 
 ### internships
 * i was a **software engineer intern @ microsoft** in the summer of 2025.
