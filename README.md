@@ -6,6 +6,9 @@ i am a software engineer and a recent computer science graduate from pomona coll
 
 ## a little about me...
 
+### career
+* i am currently a software engineer at microsoft
+
 ### internships
 * i was a **software engineer intern @ microsoft** in the summer of 2025.
 * i was an **explorer intern @ microsoft** in the summer of 2024.
